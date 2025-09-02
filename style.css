@@ -1,0 +1,893 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    padding: 0;
+    margin: 0%;
+    box-sizing: border-box;
+    font-family: "Roboto", sans-serif;
+
+}
+
+header {
+    background: #fff;
+    height: 80px;
+    width: 100%;
+    max-width: 1920px;
+    padding: 0 5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    z-index: 1212;
+}
+
+nav {
+    height: 85px;
+    width: 100%;
+    background: linear-gradient(to right, #070F3D, #391765, #491D79);
+    max-width: 1920px;
+    padding: 0 6rem;
+    position: fixed;
+    z-index: 0;
+    top: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navLogo {
+    height: 100px;
+    width: 100px;
+    margin-left: 1.5rem;
+}
+
+.navBtn {
+    width: 180px;
+    height: 50px;
+    background-color: #fff;
+    color: #010E39;
+    display: flex;
+    font-size: 1.2rem;
+    gap: 10px;
+    align-items: center;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+header img {
+    height: 160px;
+    width: 180px;
+    margin-top: 50px;
+}
+
+.icon2 {
+    background-image: linear-gradient(to right, #070F3D, #391765, #491D79);
+    color: #fff;
+    /* border-radius: 5px 0 0 5px; */
+}
+
+.text2 {
+    color: #000E38 !important;
+}
+
+#btn {
+    width: 180px;
+    border: 2px solid #000E38;
+    border-radius: 5px;
+}
+
+#btn2 {
+    width: 180px;
+    min-width: 150px !important;
+    border: 2px solid #ffffff;
+    border-radius: 5px;
+}
+
+.banner {
+    height: 620px;
+    width: 100%;
+    background-image: linear-gradient(to right, #070F3D, #391765, #491D79);
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    position: relative;
+    z-index: -1;
+}
+
+.address {
+    width: 100%;
+    padding: 10px 20px;
+    border-radius: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 4%;
+    border: 1px solid #D4AF7D;
+}
+
+.address h3 {
+    color: #3F186A;
+    font-size: 1.5rem;
+}
+
+.address p {
+    color: #000E38;
+}
+
+.hrLine {
+    height: 80px;
+    width: 1px;
+    background-color: #D4AF7D;
+}
+
+.banner .left {
+    width: 30%;
+}
+
+.banner .center {
+    width: 32%;
+    height: 100%;
+    display: flex;
+    gap: 2rem;
+    overflow: hidden;
+}
+
+.banner .right {
+    width: 28%;
+    /* border: 2px solid #D4AF7D; */
+}
+
+.center div {
+    animation: up_down 12s infinite forwards;
+
+}
+
+
+@keyframes up_down {
+    0% {
+        transform: translateY(0);
+    }
+
+    100% {
+        transform: translateY(-100%);
+    }
+}
+
+.center img {
+    width: 80%;
+}
+
+.center marquee:first-child img {
+    display: block;
+    margin-bottom: 1rem;
+}
+
+.center marquee:nth-child(2) img {
+    display: block;
+    margin-bottom: 4rem;
+}
+
+.center marquee:nth-child(3) img {
+    display: block;
+    margin-bottom: 1rem;
+}
+
+
+.left>h2 {
+    color: #FFCC81;
+    font-size: 3.2rem;
+    letter-spacing: 4.1px;
+    margin: 0.7rem 0;
+
+}
+
+.left>h1 {
+    color: #FFCC81;
+    font-size: 3rem;
+}
+
+.left>span {
+    color: #FFCC81;
+    text-transform: uppercase;
+    font-size: 1.7rem;
+}
+
+
+
+
+.outer_add {
+    background-color: #F6CA8B;
+    padding: 10px;
+    border-radius: 100px;
+    margin-top: 1rem;
+}
+
+.formcnt {
+    height: fit-content;
+    width: 95%;
+    background: linear-gradient(to right, #2d144b, #3D1965, #37125e);
+    border-radius: 10px;
+    padding: 1.5rem;
+}
+
+.formcnt h2 {
+    color: #ffffff;
+    padding-top: 1rem;
+}
+
+.formcnt form input,
+.formcnt form textarea {
+    height: 40px;
+    width: 100%;
+    border-radius: 5px;
+    border: none;
+    margin: 1rem 0;
+    padding: 0 10px;
+    border: none;
+    background: #3f275c;
+    outline: none;
+}
+
+.formcnt form textarea {
+    height: 80px;
+    padding-top: 10px;
+}
+
+.formcnt input::placeholder,
+.formcnt textarea::placeholder {
+    color: #ffffff;
+    background: transparent;
+    font-size: 1rem;
+    font-weight: 300;
+}
+
+.submit-btn,
+#appBtn {
+    height: 45px;
+    width: 50%;
+    border-radius: 5px;
+    border: none;
+    border: none;
+    background-color: transparent;
+    color: #000E38;
+    font-size: 1.2rem;
+    cursor: pointer;
+    display: flex;
+    gap: 2rem;
+    border: 2px solid #fff;
+    transition: all 2s linear;
+}
+
+.submit-btn .icon,
+#appBtn .icon {
+    background-color: #fff;
+    padding: 0 5px;
+    font-weight: 660;
+    width: 30%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.icon i {
+    rotate: -45deg;
+    font-weight: thin;
+}
+
+.submit-btn .text {
+    background-color: transparent;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #fff;
+    font-size: 1rem;
+}
+
+.bannerCardSection {
+    height: fit-content;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 2.5rem;
+    align-items: center;
+    margin-top: 4rem;
+}
+
+
+.bannerCard {
+    height: 180px;
+    width: 15%;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 0.5rem;
+    font-family: sans-serif;
+}
+
+.bannerCard img {
+    width: 100%;
+    position: absolute;
+}
+
+.bannerCard h2 {
+    color: #010E39;
+    font-size: 1.4rem;
+    font-weight: 450;
+}
+
+.bannerCard h1 {
+    color: #010E39;
+    font-family: sans-serif;
+}
+
+.participating_schoolmainCnt {
+    width: 100%;
+    height: fit-content;
+    padding: 1rem 0;
+    overflow: scroll;
+}
+
+.participating_schoolCardCnt {
+    width: 140%;
+    height: fit-content;
+    padding: 0.5rem 0;
+    display: flex;
+    align-items: center;
+    gap: 2%;
+}
+
+.participating_card {
+    width: 10%;
+    min-width: 200px;
+    height: 100px;
+    border: 1px solid rgb(218, 218, 218);
+    border-radius: 4px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+
+}
+
+.participating_card img {
+    width: 85%;
+    height: 85%;
+    object-fit: contain;
+}
+
+.participating_schoolmainCnt::-webkit-scrollbar {
+    display: none;
+}
+
+.p_sc_cnt h1 {
+    text-align: center;
+    margin: 2rem 0;
+}
+
+#eventVideo {
+    height: 600px;
+    width: 100%;
+    margin: 3rem 0;
+}
+
+.chooseSchoolBestCnt {
+    width: 100%;
+    overflow: scroll;
+}
+
+.chooseSchoolBest {
+    height: fit-content;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    align-items: center;
+
+    padding: 2rem 0;
+}
+
+.chooseSchoolHeading {
+    text-align: center;
+    margin: 1.5rem 0;
+}
+
+.chooseSchoolBest .school_best {
+    height: 280px;
+    width: 20%;
+    min-width: 300px;
+    border: 2px solid;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    gap: 1rem;
+    padding: 1.2rem;
+    color: #fff;
+    border-radius: 16px;
+    box-shadow: 0px -20px 15px rgba(0, 0, 0, 0.8) inset;
+    font-family: sans-serif;
+    background-size: cover;
+}
+
+.school_best h3 {
+    font-size: 1.2rem;
+}
+
+.school_best p {
+    font-size: 1rem;
+    font-weight: 300;
+}
+
+.chooseSchoolBest .school_best:nth-child(1) {
+    background-image: url("./assets/Mask\ group\ \(4\).png");
+}
+
+.chooseSchoolBest .school_best:nth-child(2) {
+    background-image: url("./assets/Mask\ group\ \(1\).png");
+}
+
+.chooseSchoolBest .school_best:nth-child(3) {
+    background-image: url("./assets/Mask\ group\ \(2\).png");
+}
+
+.chooseSchoolBest .school_best:nth-child(4) {
+    background-image: url("./assets/Mask\ group\ \(3\).png");
+}
+
+#register_gr_btn {
+    display: none;
+}
+
+.schoolAppointment {
+    height: 600px;
+    width: 100%;
+    background-image: url("./assets/schedule_appointment.png");
+    background-size: cover;
+    background-position: center;
+}
+
+.schoolAppointmentCard {
+    height: 100%;
+    width: 35%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1rem;
+    margin-left: 5rem;
+    font-family: sans-serif;
+}
+
+.schoolAppointmentCard>p {
+    color: #8154B2;
+    font-size: 1.5rem;
+    font-style: italic;
+}
+
+.schoolAppointmentCard h2 {
+    color: #000E38;
+    font-size: 3.5rem;
+    font-style: italic;
+    font-weight: 500;
+}
+
+.textCnt {
+    font-size: 0.7rem;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+
+}
+
+#appBtn {
+    border: 2px solid #000E38;
+    width: 200px;
+    gap: 10px;
+    margin-top: 1.1rem;
+}
+
+.ExhibitionSection {
+    height: 530px;
+    width: 100%;
+    background-image: linear-gradient(to top, #000E38, #3F186A);
+}
+
+.ExhibitionSection h1 {
+    text-align: center;
+    color: #fff;
+    padding: 4rem 0 3rem 0;
+    font-size: 2.8rem;
+    font-weight: 400;
+}
+
+.oval {
+    height: 190px;
+    width: 100%;
+    background-image: url("./assets/Rectangle\ 679.png");
+    background-position: center;
+    display: flex;
+    background-size: cover;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    margin-bottom: 4rem;
+}
+
+.scrollCnt {
+    width: 100%;
+    overflow: scroll;
+    padding: 0 2rem;
+
+}
+
+::-webkit-scrollbar {
+    display: none;
+}
+
+.ExhibitionCnt {
+    width: 120%;
+    display: flex;
+    align-items: center;
+    /* flex-wrap: wrap; */
+    gap: 1rem;
+    overflow-y: scroll;
+}
+
+.ExhibitionCard {
+    height: 330px;
+    min-height: 330px;
+    width: 350px;
+    min-width: 250px;
+    border-radius: 10px;
+    background-image: linear-gradient(to bottom, #DDBFFF, #EDDDFF);
+    padding: 2rem;
+
+}
+
+.ExhibitionCard h2 {
+    color: #000E38;
+    font-size: 20px;
+    font-family: sans-serif;
+    margin-bottom: 1rem;
+}
+
+.ExhibitionCard p {
+    color: #3F186A;
+    font-weight: 350;
+    font-size: 1.1rem;
+    font-family: sans-serif;
+}
+
+.ExhibitionCard img {
+    width: 60px;
+    height: 60px;
+    margin-bottom: 2rem;
+}
+
+.footercnt {
+    height: fit-content;
+    width: 100%;
+    padding: 5rem;
+    background-image: linear-gradient(to top, #000E38, #3F186A);
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    align-items: center;
+    margin-top: 2rem;
+    flex-wrap: wrap;
+}
+
+.footerBox {
+    width: 18%;
+    min-width: 250px;
+    height: 200px;
+    cursor: pointer;
+    color: #fff;
+}
+
+.footercnt .footerBox:nth-child(1) img {
+    width: 141px;
+    height: 121px;
+}
+
+.footercnt .footerBox:nth-child(2),
+.footercnt .footerBox:nth-child(3),
+.footercnt .footerBox:nth-child(4) {
+    display: flex;
+    gap: 1rem;
+    padding: 1rem;
+}
+
+.footercnt .footerBox:nth-child(2) img,
+.footercnt .footerBox:nth-child(3) img,
+.footercnt .footerBox:nth-child(4) img {
+    height: 3rem;
+}
+
+.footercnt .footerBox:nth-child(2) h2,
+.footercnt .footerBox:nth-child(3) h2,
+.footercnt .footerBox:nth-child(4) h2,
+.footercnt .footerBox:nth-child(5) h2 {
+    font-size: 1.1rem;
+    font-weight: 400;
+    margin-bottom: 1rem;
+}
+
+.footercnt .footerBox:nth-child(2) p,
+.footercnt .footerBox:nth-child(3) p,
+.footercnt .footerBox:nth-child(4) p {
+    height: 0.7rem;
+    font-weight: 200;
+    line-height: 1.3rem;
+}
+
+.footercnt .footerBox:nth-child(5) {
+    padding: 1rem;
+
+}
+
+
+.footercnt+p {
+    text-align: center;
+    color: #000E38;
+    margin: 1rem 0;
+    font-weight: 300;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width:768px) {
+    nav {
+        display: none;
+    }
+
+    .submit-btn {
+        display: none;
+    }
+
+    header {
+        height: 60px;
+        padding-left: 2rem;
+    }
+
+    header img {
+        height: 80px;
+        width: 80px;
+        margin-top: 20px;
+    }
+
+    .banner .right {
+        display: none;
+    }
+
+    .banner .left {
+        width: 90%;
+        order: 2;
+    }
+
+    .banner {
+        width: 100%;
+        background-image: linear-gradient(#fff, #fff);
+        background-image: url("./assets/banner_mob.png");
+        background-size: cover;
+        background-position: center;
+        position: relative;
+        height: 500px;
+        flex-direction: column;
+    }
+
+
+    .left>h2 {
+        color: #FFCC81;
+        font-size: 2rem;
+        letter-spacing: 4.1px;
+        margin: 0.7rem 0;
+
+    }
+
+    .left>h1 {
+        color: #FFCC81;
+        font-size: 2.3rem;
+    }
+
+    .left>span {
+        color: #FFCC81;
+        text-transform: uppercase;
+        font-size: 1rem;
+    }
+
+    .address {
+        padding: 0;
+        margin: 0;
+        text-align: center;
+    }
+
+    .address h3 {
+        color: #3F186A;
+        font-size: 1rem;
+    }
+
+    .address p {
+        color: #000E38;
+
+    }
+
+    .left {
+        position: absolute;
+        top: 70%;
+    }
+
+    .outer_add {
+        width: 100%;
+        position: absolute;
+        top: 153%;
+    }
+
+
+    .banner .center {
+        display: flex;
+        width: 100%;
+
+    }
+
+    .banner .center div {
+        animation: none;
+        margin-top: 3rem;
+        display: flex;
+        gap: 1rem;
+    }
+
+    .left>h2 {
+
+        font-size: 1rem;
+        text-align: center;
+
+    }
+
+    .left>h1 {
+        font-size: 1.4rem;
+        text-align: center;
+    }
+
+    .left>span {
+        display: block;
+        font-size: 0.6rem;
+        text-align: center;
+    }
+
+    .center img {
+        width: 125px;
+        height: 250px;
+    }
+
+    .center div img:nth-child(odd) {
+        margin-top: 2rem;
+    }
+
+    .bannerCardSection {
+        /* width: 100%; */
+        margin: auto;
+        margin-top: 10rem;
+        flex-wrap: wrap;
+        gap: 1rem;
+        justify-content: center;
+        /* flex-direction: column; */
+
+    }
+
+    .bannerCard {
+        width: 45% !important;
+    }
+
+    /* school appointment */
+    .schoolAppointment {
+        background-image: url("./assets/school_app_mob.png");
+    }
+
+    .schoolAppointmentCard {
+        width: 90%;
+        margin-left: 0;
+        justify-content: start;
+        padding: 2rem;
+    }
+
+    .schoolAppointmentCard h2 {
+        font-size: 1rem;
+    }
+
+    /* .ExhibitionCnt {
+        width: 100%;
+        overflow: scroll;
+        height: 600px;
+
+    }
+
+    .ExhibitionCard {
+        width: 45%;
+        height: fit-content;
+        padding: 1rem;
+        height: 350px;
+    }
+
+    .ExhibitionSection {
+        overflow: hidden;
+        box-shadow: 0 5rem 5rem #010E39 inset;
+    } */
+
+    #eventVideo {
+        height: 300px;
+        margin: 0;
+    }
+
+    #register_gr_btn {
+        width: 100%;
+        display: block;
+        cursor: pointer;
+    }
+
+    .oval img {
+        display: none;
+    }
+
+    .oval {
+        height: 4rem;
+        /* box-shadow: 5rem// 0 0 #010E39 inset; */
+    }
+
+    .chooseSchoolBest {
+        width: 100%;
+
+
+        overflow: scroll;
+    }
+
+    .school_best {
+        width: 140%;
+    }
+
+    .school_best:nth-child(1) {
+        margin-left: 2rem;
+    }
+
+    .ExhibitionSection>h1 {
+        font-size: 1.5rem;
+    }
+
+    /* footer */
+    .footercnt {
+        flex-direction: column;
+        align-items: start;
+        padding: 0;
+    }
+
+    .footercnt .footerBox:nth-child(2),
+    .footercnt .footerBox:nth-child(3),
+    .footercnt .footerBox:nth-child(4) {
+        display: none;
+    }
+}
+
+
+
+@keyframes move_horizental {
+    0% {
+        transform: translateX(0);
+    }
+
+    100% {
+        transform: translateX(0);
+    }
+
+}
